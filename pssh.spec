@@ -1,6 +1,6 @@
 %define name		pssh
 %define version		2.3.1
-%define release		2
+%define release		3
 
 Summary:	Parallel SSH tools
 Name:		%{name}
@@ -10,7 +10,7 @@ Group:		Networking/Remote access
 Source:		http://parallel-ssh.googlecode.com/files/%{name}-%{version}.tar.gz
 Patch0:		man-install-2.3.1.patch
 License:	BSD
-Url:		https://parallel-ssh.googlecode.com/
+Url:		https://github.com/lilydjwg/pssh
 BuildRoot:      %{_tmppath}/%{name}-%{version}-%{release}-buildroot
 Requires:	openssh
 Requires:	python-psshlib = %{version}-%{release}
