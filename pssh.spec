@@ -32,7 +32,7 @@ The psshlib library enables custom applications to use PSSH.
 
 %prep 
 %setup -q
-%patch0 -p0
+%patch 0 -p0
 
 %install
 %__rm -rf %{buildroot}
